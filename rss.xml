@@ -5,15 +5,29 @@
     <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
     <description>Resumen de inconvenientes: obras y cortes, accesos y autopistas (AUBASA), camino a la Costa Atlántica y transporte público.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 19:59:59 -0300</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:25:22 -0300</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="https://radiofmq.github.io/rss-transito/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>🚗 Accesos y autopistas — 30/11 19:59</title>
+      <title>🚧 Obras y cortes — 02/12 06:25</title>
       <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
-      <guid isPermaLink="false">accesos-84351d067101</guid>
-      <pubDate>Mon, 30 Nov 2026 19:59:59 -0300</pubDate>
-      <description><![CDATA[<ul><li data-ts="2026-11-30T19:59:59-03:00">Acceso Oeste Vehículo con desperfecto mecánico Tres de Febrero, KM 15.30. Sentido a Luján. Reducción de carril izquierdo. Se registran demoras. Circule con precaución.</li><li data-ts="2026-11-30T19:59:59-03:00">Acceso Oeste Vehículo con desperfecto mecánico Moreno, KM 36.64. Sentido a Luján. Carril derecho reducido. Se registran demoras. Circule con precaución. Acceso Oeste Incendio de pastizal Morón, KM 22.28. Sentido a Luján. Visibilidad reducida. Se registran demoras. Circule con precaución.</li></ul>]]></description>
+      <guid isPermaLink="false">obras-060ead363404</guid>
+      <pubDate>Wed, 02 Dec 2026 06:25:22 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-02T06:25:22-03:00"><b>AUBASA (Bs. As.–La Plata):</b> Balizamiento por obras del nuevo cuarto carril desde el Km. 20 al Km. 20,5 sentido a La Plata. Afecta banquina externa.</li><li data-ts="2026-12-02T06:25:22-03:00"><b>AUBASA (Bs. As.–La Plata):</b> Balizamiento por obras del nuevo cuarto carril desde el Km. 16,7 al Km. 17,1 sentido a La Plata. Afecta banquina externa.</li><li data-ts="2026-12-02T06:25:22-03:00"><b>AUBASA (Bs. As.–La Plata):</b> Balizamiento por obras del nuevo cuarto carril desde el Km. 19,3 al Km. 19,9 sentido a La Plata. Afecta carril 4.</li><li data-ts="2026-12-02T06:25:22-03:00"><b>AUBASA (Bs. As.–La Plata):</b> Balizamiento por obras del nuevo cuarto carril desde el Km. 26 al Km. 27 sentido a La Plata. Afecta banquina externa.</li></ul>]]></description>
+    </item>
+    <item>
+      <title>🚗 Accesos y autopistas — 02/12 06:25</title>
+      <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
+      <guid isPermaLink="false">accesos-8ebed0b34a30</guid>
+      <pubDate>Wed, 02 Dec 2026 06:25:22 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-02T06:25:22-03:00">Camino Negro mano al centro.</li><li data-ts="2026-12-02T06:25:22-03:00">Gral Paz mano al Río.</li><li data-ts="2026-12-02T06:25:22-03:00">Riccheri mano al centro.</li><li data-ts="2026-12-02T06:25:22-03:00">Dellepiane mano al centro.</li><li data-ts="2026-12-02T06:25:22-03:00">Acceso Oeste mano al centro.</li><li data-ts="2026-12-02T06:25:22-03:00">Panamericana mano al centro.</li></ul>]]></description>
+    </item>
+    <item>
+      <title>🚆 Transporte público — 01/12 17:23</title>
+      <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
+      <guid isPermaLink="false">transporte-da8556c2e524</guid>
+      <pubDate>Tue, 01 Dec 2026 17:23:20 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-01T17:23:20.682000-03:00"><a href="https://www.alertastransito.com/2026/12/Tren-Mitre-no-habra-servicio-durante-cuatro-dias-por-obras.html">Tren Mitre: No habrá servicio durante cuatro días por obras</a></li></ul>]]></description>
     </item>
   </channel>
 </rss>

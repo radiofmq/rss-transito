@@ -5,15 +5,22 @@
     <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
     <description>Resumen de inconvenientes: obras y cortes, accesos y autopistas (AUBASA), camino a la Costa Atlántica y transporte público.</description>
     <language>es-AR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:58:55 -0300</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:11:49 -0300</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="https://radiofmq.github.io/rss-transito/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>🚆 Transporte público — 09/12 06:53</title>
+      <title>🚗 Accesos y autopistas — 10/12 22:11</title>
       <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
-      <guid isPermaLink="false">transporte-b604860fab04</guid>
-      <pubDate>Wed, 09 Dec 2026 06:53:05 -0300</pubDate>
-      <description><![CDATA[<ul><li data-ts="2026-12-09T06:53:05.653000-03:00"><a href="https://www.alertastransito.com/2026/12/Tren-Mitre-retoma-sus-frecuencias-habituales-tras-obras-de-renovacion-de-vias.html">Tren Mitre: Retoma sus frecuencias habituales tras las obras</a></li></ul>]]></description>
+      <guid isPermaLink="false">accesos-5e38318abcf8</guid>
+      <pubDate>Thu, 10 Dec 2026 22:11:49 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-10T22:11:49-03:00">Siniestro auto y moto en AU Perito Moreno sentido provincia, 100 metros antes de enlace con Acceso Oeste. Auto y moto. Carril derecho restringido. Herido a confirmar. Demoras desde Alberdi.</li></ul>]]></description>
+    </item>
+    <item>
+      <title>🚆 Transporte público — 10/12 06:48</title>
+      <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
+      <guid isPermaLink="false">transporte-7d7e03e94f4c</guid>
+      <pubDate>Thu, 10 Dec 2026 06:48:15 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-10T06:48:15.927000-03:00"><a href="https://www.alertastransito.com/2026/12/tren-Sarmiento-modifican-el-recorrido-de-los-trenes-por-obras.html">Tren Sarmiento: Modifican el recorrido de los trenes por obras</a></li><li data-ts="2026-12-09T06:53:05.653000-03:00"><a href="https://www.alertastransito.com/2026/12/Tren-Mitre-retoma-sus-frecuencias-habituales-tras-obras-de-renovacion-de-vias.html">Tren Mitre: Retoma sus frecuencias habituales tras las obras</a></li></ul>]]></description>
     </item>
   </channel>
 </rss>

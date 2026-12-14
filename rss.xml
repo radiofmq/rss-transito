@@ -5,15 +5,9 @@
     <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
     <description>Resumen de inconvenientes: obras y cortes, accesos y autopistas (AUBASA), camino a la Costa Atlántica y transporte público.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:36:02 -0300</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:36:22 -0300</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="https://radiofmq.github.io/rss-transito/rss.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>🚆 Transporte público — 10/12 06:48</title>
-      <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
-      <guid isPermaLink="false">transporte-644d8525942e</guid>
-      <pubDate>Thu, 10 Dec 2026 06:48:15 -0300</pubDate>
-      <description><![CDATA[<ul><li data-ts="2026-12-10T06:48:15.927000-03:00"><a href="https://www.alertastransito.com/2026/12/tren-Sarmiento-modifican-el-recorrido-de-los-trenes-por-obras.html">Tren Sarmiento: Modifican el recorrido de los trenes por obras</a></li></ul>]]></description>
-    </item>
+
   </channel>
 </rss>

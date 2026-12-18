@@ -5,9 +5,15 @@
     <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
     <description>Resumen de inconvenientes: obras y cortes, accesos y autopistas (AUBASA), camino a la Costa Atlántica y transporte público.</description>
     <language>es-AR</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:01:56 -0300</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:52:58 -0300</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="https://radiofmq.github.io/rss-transito/rss.xml" rel="self" type="application/rss+xml"/>
-
+    <item>
+      <title>🚗 Accesos y autopistas — 18/12 14:52</title>
+      <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
+      <guid isPermaLink="false">accesos-040cd1286422</guid>
+      <pubDate>Fri, 18 Dec 2026 14:52:58 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-18T14:52:58-03:00">Camino Negro mano al centro.</li><li data-ts="2026-12-18T14:52:58-03:00">Gral Paz mano al Río.</li><li data-ts="2026-12-18T14:52:58-03:00">Riccheri mano al centro.</li><li data-ts="2026-12-18T14:52:58-03:00">Dellepiane mano al centro.</li><li data-ts="2026-12-18T14:52:58-03:00">Acceso Oeste mano al centro.</li><li data-ts="2026-12-18T14:52:58-03:00">Panamericana mano al centro.</li><li data-ts="2026-12-18T14:52:58-03:00"><b>AUBASA (Bs. As.–La Plata):</b> Tránsito intenso sentido a CABA. Hacia La Plata sin demoras.</li><li data-ts="2026-12-18T14:52:58-03:00"><b>AUBASA (Bs. As.–La Plata):</b> Balizamiento por trabajos de mantenimiento desde el km 18.1 al 18.4 en sentido a La Plata, afecta el carril derecho.</li></ul>]]></description>
+    </item>
   </channel>
 </rss>

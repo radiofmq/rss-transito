@@ -5,22 +5,29 @@
     <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
     <description>Resumen de inconvenientes: obras y cortes, accesos y autopistas (AUBASA), camino a la Costa Atlántica y transporte público.</description>
     <language>es-AR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:55:42 -0300</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:16:53 -0300</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="https://radiofmq.github.io/rss-transito/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>🚗 Accesos y autopistas — 21/12 22:55</title>
+      <title>🚧 Obras y cortes — 22/12 18:16</title>
       <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
-      <guid isPermaLink="false">accesos-66287c1e8a25</guid>
-      <pubDate>Mon, 21 Dec 2026 22:55:42 -0300</pubDate>
-      <description><![CDATA[<ul><li data-ts="2026-12-21T22:55:42-03:00">Gral Paz ambas manos.</li><li data-ts="2026-12-21T22:55:42-03:00">Acceso Oeste mano al oeste.</li><li data-ts="2026-12-21T22:55:42-03:00">Panamericana mano al norte.</li></ul>]]></description>
+      <guid isPermaLink="false">obras-9c57bdf32ae0</guid>
+      <pubDate>Tue, 22 Dec 2026 18:16:53 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-22T18:16:53-03:00"><b>AUBASA (Bs. As.–La Plata):</b> Precaucion: Camión detenido en el km 20,5 sentido LP. calzada reducida. Cierre de conexión de Paseo del Bajo con AU 25 de Mayo sentido Liniers Ezeiza por camión detenido con desperfectos mecánicos.</li></ul>]]></description>
     </item>
     <item>
-      <title>🚆 Transporte público — 21/12 11:53</title>
+      <title>🚗 Accesos y autopistas — 22/12 18:16</title>
       <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
-      <guid isPermaLink="false">transporte-2fd82ce3f603</guid>
-      <pubDate>Mon, 21 Dec 2026 11:53:36 -0300</pubDate>
-      <description><![CDATA[<ul><li data-ts="2026-12-21T11:53:36.640000-03:00"><a href="https://www.alertastransito.com/2026/12/Tren-Universitario-cambios-en-el-servicio-durante-enero-2027-por-obras.html">Tren Universitario: Cambios en el servicio durante enero por obras</a></li></ul>]]></description>
+      <guid isPermaLink="false">accesos-98e79769e5e0</guid>
+      <pubDate>Tue, 22 Dec 2026 18:16:53 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-22T18:16:53-03:00"><b>AUBASA (Bs. As.–La Plata):</b> balizamiento por tareas de mantenimiento: km 52,2→52,8 sentido a (carriles 1 y).</li><li data-ts="2026-12-22T18:16:53-03:00">Incendio de vehículo Panamericana Ramal Tigre, KM 23. Altura Malvinas Argentinas. Sentido a CABA. Banquina externa obstruida. Se registran demoras. Circule con precaución.</li><li data-ts="2026-12-22T18:16:53-03:00">Camino del Buen Ayre demoras en la salida hacia Acceso Oeste por gran congestión de tránsito.</li><li data-ts="2026-12-22T18:16:53-03:00">Choque en Gral Paz alt Lope de Vega mano al Rio.</li></ul>]]></description>
+    </item>
+    <item>
+      <title>🚆 Transporte público — 22/12 15:44</title>
+      <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
+      <guid isPermaLink="false">transporte-f60283cb1316</guid>
+      <pubDate>Tue, 22 Dec 2026 15:44:04 -0300</pubDate>
+      <description><![CDATA[<ul><li data-ts="2026-12-22T15:44:04.361000-03:00"><a href="https://www.alertastransito.com/2026/12/Tren-Mitre-ramal-Tigre-estara-interrumpido-durante-mas-de-un-mes-por-obras.html">Tren Mitre ramal Tigre estará interrumpido durante más de un mes por obras</a></li><li data-ts="2026-12-21T11:53:36.640000-03:00"><a href="https://www.alertastransito.com/2026/12/Tren-Universitario-cambios-en-el-servicio-durante-enero-2027-por-obras.html">Tren Universitario: Cambios en el servicio durante enero por obras</a></li></ul>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,15 +5,9 @@
     <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
     <description>Resumen de inconvenientes: obras y cortes, accesos y autopistas (AUBASA), camino a la Costa Atlántica y transporte público.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:05:13 -0300</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:53:34 -0300</lastBuildDate>
     <ttl>15</ttl>
     <atom:link href="https://radiofmq.github.io/rss-transito/rss.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>🚆 Transporte público — 22/12 15:44</title>
-      <link>https://www.alertastransito.com/p/alertas-de-transito-y-tiempo-manana-y.html</link>
-      <guid isPermaLink="false">transporte-8c2db75fa968</guid>
-      <pubDate>Tue, 22 Dec 2026 15:44:04 -0300</pubDate>
-      <description><![CDATA[<ul><li data-ts="2026-12-22T15:44:04.361000-03:00"><a href="https://www.alertastransito.com/2026/12/Tren-Mitre-ramal-Tigre-estara-interrumpido-durante-mas-de-un-mes-por-obras.html">Tren Mitre ramal Tigre estará interrumpido durante más de un mes por obras</a></li></ul>]]></description>
-    </item>
+
   </channel>
 </rss>
